@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+venv/
+
+# downloaded / decrypted media and keyrings stay local
+*.mp4
+*.m4a
+keys.json
+out/
+INDEX.md
